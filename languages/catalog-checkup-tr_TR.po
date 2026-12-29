@@ -1,0 +1,440 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Catalog Checkup 1.7.2\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: catalog-checkup\n"
+
+msgid "Catalog Checkup for WooCommerce"
+msgstr "WooCommerce için Catalog Checkup"
+
+msgid "Finds products that lose sales: no price, a buy button with no link, a sale price that is not lower, no image, no category, wrong stock status and more. Reads only your own WooCommerce data; it never visits any website."
+msgstr "Satış kaybettiren ürünleri bulur: fiyatı olmayan, satın alma düğmesinde bağlantı bulunmayan, indirimli fiyatı daha düşük olmayan, görseli veya kategorisi olmayan, stok durumu yanlış olan ürünler ve daha fazlası. Yalnızca kendi WooCommerce verilerinizi okur; hiçbir web sitesini ziyaret etmez."
+
+msgid "Kiamars Jahangiry"
+msgstr "Kiamars Jahangiry"
+
+msgid "Catalog Checkup"
+msgstr "Catalog Checkup"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Getting the list of products…"
+msgstr "Ürün listesi alınıyor…"
+
+#, php-format
+msgid "Checked %1$d of %2$d products. Needs attention: %3$d. Please keep this page open."
+msgstr "%2$d üründen %1$d tanesi kontrol edildi. İlgilenilmesi gereken: %3$d. Lütfen bu sayfayı açık tutun."
+
+msgid "Done. Loading the report…"
+msgstr "Tamamlandı. Rapor yükleniyor…"
+
+msgid "Stopped. Loading the products checked so far…"
+msgstr "Durduruldu. Şimdiye kadar kontrol edilen ürünler yükleniyor…"
+
+msgid "There are no published products to check."
+msgstr "Kontrol edilecek yayınlanmış ürün yok."
+
+msgid "The check could not continue. Please refresh the page and try again."
+msgstr "Kontrole devam edilemedi. Lütfen sayfayı yenileyip tekrar deneyin."
+
+msgid "You are not allowed to do this."
+msgstr "Bunu yapma izniniz yok."
+
+msgid "Problem"
+msgstr "Sorun"
+
+msgid "Warning"
+msgstr "Uyarı"
+
+msgid "Tip"
+msgstr "İpucu"
+
+msgid "Edit product"
+msgstr "Ürünü düzenle"
+
+msgid "View in shop"
+msgstr "Mağazada görüntüle"
+
+msgid "Level"
+msgstr "Düzey"
+
+msgid "Product"
+msgstr "Ürün"
+
+msgid "SKU"
+msgstr "Stok kodu"
+
+msgid "Found"
+msgstr "Bulgu"
+
+msgid "Details"
+msgstr "Ayrıntılar"
+
+msgid "Back to the overview"
+msgstr "Genel görünüme dön"
+
+msgid "Show this tip again"
+msgstr "Bu ipucunu tekrar göster"
+
+msgid "Hide this tip"
+msgstr "Bu ipucunu gizle"
+
+msgid "Is this on purpose in your shop? Hide it. You can show it again at any time."
+msgstr "Mağazanızda bu bilinçli bir tercih mi? Öyleyse gizleyin. İstediğiniz zaman tekrar gösterebilirsiniz."
+
+msgid "Products"
+msgstr "Ürünler"
+
+#, php-format
+msgid "Needs attention (%s)"
+msgstr "İlgilenilmesi gerekenler (%s)"
+
+#, php-format
+msgid "Problems (%s)"
+msgstr "Sorunlar (%s)"
+
+#, php-format
+msgid "Warnings (%s)"
+msgstr "Uyarılar (%s)"
+
+#, php-format
+msgid "Only tips (%s)"
+msgstr "Yalnızca ipucu olanlar (%s)"
+
+#, php-format
+msgid "All checked (%s)"
+msgstr "Tüm kontrol edilenler (%s)"
+
+msgid "None of the checked products needs attention. Choose another list above to see them."
+msgstr "Kontrol edilen ürünlerin hiçbiriyle ilgilenmeniz gerekmiyor. Ürünleri görmek için yukarıdan başka bir liste seçin."
+
+msgid "No products here."
+msgstr "Burada ürün yok."
+
+msgid "Open a product, fix it and save it. It is checked again as soon as you save."
+msgstr "Bir ürünü açın, düzeltin ve kaydedin. Kaydettiğiniz anda yeniden kontrol edilir."
+
+msgid "Also found"
+msgstr "Diğer bulgular"
+
+msgid "What to fix"
+msgstr "Düzeltilecekler"
+
+msgid "Actions"
+msgstr "İşlemler"
+
+#, php-format
+msgid "Checked %s ago"
+msgstr "%s önce kontrol edildi"
+
+#, php-format
+msgid "Edit product: %s"
+msgstr "Ürünü düzenle: %s"
+
+#, php-format
+msgid "View in shop: %s (opens in a new tab)"
+msgstr "Mağazada görüntüle: %s (yeni sekmede açılır)"
+
+#, php-format
+msgid "Check again: %s"
+msgstr "Yeniden kontrol et: %s"
+
+msgid "Check again"
+msgstr "Yeniden kontrol et"
+
+msgid "Hidden tips"
+msgstr "Gizlenen ipuçları"
+
+msgid "Show again"
+msgstr "Tekrar göster"
+
+msgid "Find the products that need fixing"
+msgstr "Düzeltilmesi gereken ürünleri bulun"
+
+msgid "Click the button to check every published product: prices, buy buttons, images, categories, descriptions and stock."
+msgstr "Yayınlanmış tüm ürünleri kontrol etmek için düğmeye tıklayın: fiyatlar, satın alma düğmeleri, görseller, kategoriler, açıklamalar ve stok."
+
+msgid "Start with the problems: customers cannot buy these products, or see something wrong."
+msgstr "Sorunlarla başlayın: Müşteriler bu ürünleri satın alamıyor veya yanlış bir şey görüyor."
+
+msgid "No problems were found. The warnings are worth a look."
+msgstr "Sorun bulunamadı. Uyarılara göz atmanızda fayda var."
+
+msgid "The check is not complete"
+msgstr "Kontrol tamamlanmadı"
+
+msgid "No problems so far, but not every product was checked. Check all products to see the whole shop."
+msgstr "Şu ana kadar sorun yok, ancak bazı ürünler kontrol edilmedi. Mağazanın tamamını görmek için tüm ürünleri kontrol edin."
+
+msgid "Nothing urgent"
+msgstr "Acil bir şey yok"
+
+msgid "Everything looks good"
+msgstr "Her şey yolunda görünüyor"
+
+msgid "No problems or warnings. Some tips are hidden."
+msgstr "Sorun veya uyarı yok. Bazı ipuçları gizlendi."
+
+msgid "No problems, warnings or tips."
+msgstr "Sorun, uyarı veya ipucu yok."
+
+#, php-format
+msgid "Products checked: %1$s. Last full check: %2$s."
+msgstr "Kontrol edilen ürün: %1$s. Son tam kontrol: %2$s."
+
+msgid "The last full check was stopped before the end."
+msgstr "Son tam kontrol, bitmeden durduruldu."
+
+msgid "Only your own shop data is read. No website is visited and nothing is changed."
+msgstr "Yalnızca kendi mağazanızın verileri okunur. Hiçbir web sitesi ziyaret edilmez ve hiçbir şey değiştirilmez."
+
+msgid "Check all products again"
+msgstr "Tüm ürünleri yeniden kontrol et"
+
+msgid "Check all products"
+msgstr "Tüm ürünleri kontrol et"
+
+msgid "Stop"
+msgstr "Durdur"
+
+msgid "Download for Excel"
+msgstr "Excel için indir"
+
+msgid "Progress of the check"
+msgstr "Kontrolün ilerleme durumu"
+
+msgid "Problems"
+msgstr "Sorunlar"
+
+msgid "Fix these first. Customers cannot buy the product, or see something wrong."
+msgstr "Önce bunları düzeltin. Müşteriler ürünü satın alamıyor veya yanlış bir şey görüyor."
+
+msgid "Warnings"
+msgstr "Uyarılar"
+
+msgid "Something is missing or does not add up."
+msgstr "Bir şey eksik veya tutarsız."
+
+msgid "Tips"
+msgstr "İpuçları"
+
+msgid "Not urgent. Improve these when you have time. If one does not matter for your shop, open it to hide it."
+msgstr "Acil değil. Vaktiniz olduğunda bunları iyileştirin. Mağazanız için önemli olmayan bir ipucu varsa açıp gizleyebilirsiniz."
+
+msgid "Nothing to fix."
+msgstr "Düzeltilecek bir şey yok."
+
+msgid "Nothing else."
+msgstr "Başka bir şey yok."
+
+msgid "OK"
+msgstr "Sorunsuz"
+
+msgid "0123456789"
+msgstr "0123456789"
+
+msgid "No price. WooCommerce hides the \"Add to cart\" button, so nobody can buy it."
+msgstr "Fiyat yok. WooCommerce \"Sepete Ekle\" düğmesini gizlediği için bu ürünü kimse satın alamaz."
+
+msgid "None of the variations has a price (or there are no variations), so nobody can buy this product."
+msgstr "Varyasyonların hiçbirinin fiyatı yok (veya hiç varyasyon yok), bu yüzden bu ürünü kimse satın alamaz."
+
+#, php-format
+msgid "%1$d of %2$d variations have no price. Customers cannot choose them."
+msgstr "%2$d varyasyondan %1$d tanesinin fiyatı yok. Müşteriler bunları seçemez."
+
+msgid "The price is 0. If the product is not meant to be free, customers can order it for nothing."
+msgstr "Fiyat 0. Ürünü bilerek ücretsiz yapmadıysanız dikkat edin: Müşteriler onu bedavaya sipariş edebilir."
+
+#, php-format
+msgid "The sale price (%1$s) is not lower than the regular price (%2$s), so WooCommerce does not treat it as a sale. Enter a lower sale price or leave it empty."
+msgstr "İndirimli fiyat (%1$s) normal fiyattan (%2$s) düşük olmadığı için WooCommerce bunu indirim saymıyor. Daha düşük bir indirimli fiyat girin veya alanı boş bırakın."
+
+#, php-format
+msgid "The sale ended on %s, but the product is still sold at the sale price. WordPress scheduled tasks (WP-Cron) may not be running."
+msgstr "İndirim şu tarihte sona erdi: %s. Ancak ürün hâlâ indirimli fiyattan satılıyor. WordPress'in zamanlanmış görevleri (WP-Cron) çalışmıyor olabilir."
+
+msgid "This grouped product contains no products."
+msgstr "Bu gruplandırılmış ürün hiç ürün içermiyor."
+
+msgid "The buy button has no link: the \"Product URL\" of this external product is empty."
+msgstr "Satın alma düğmesinde bağlantı yok: Bu harici ürünün \"Ürün bağlantısı\" alanı boş."
+
+#, php-format
+msgid "The buy button links to \"%s\", which is not a full web address."
+msgstr "Satın alma düğmesi \"%s\" adresine gidiyor, ancak bu tam bir web adresi değil."
+
+msgid "No name. Customers and search engines see a product without a title. Open the product and enter its name."
+msgstr "Ad yok. Müşteriler ve arama motorları başlıksız bir ürün görüyor. Ürünü açıp adını girin."
+
+msgid "No product image. Customers cannot see what they are buying, and the shop shows a placeholder."
+msgstr "Ürün görseli yok. Müşteriler ne satın aldıklarını göremiyor ve mağaza bir yer tutucu görsel gösteriyor."
+
+msgid "The product image was deleted from the Media Library, so the shop shows a placeholder."
+msgstr "Ürün görseli Ortam Kütüphanesi'nden silindiği için mağaza bir yer tutucu görsel gösteriyor."
+
+msgid "The product image has no alternative text. Screen readers and image search cannot tell what it shows."
+msgstr "Ürün görselinin alternatif metni yok. Ekran okuyucular ve görsel arama, görselin ne gösterdiğini anlayamaz."
+
+msgid "No category (or only the default \"Uncategorized\"). Customers browsing categories will not find it."
+msgstr "Kategori yok (veya yalnızca varsayılan \"Genel\" kategorisi var). Kategorilere göz atan müşteriler bu ürünü bulamaz."
+
+msgid "No description at all. Customers and search engines learn nothing about the product."
+msgstr "Hiç açıklama yok. Müşteriler ve arama motorları ürün hakkında bilgi edinemez."
+
+#, php-format
+msgid "The description is very short (%d words)."
+msgstr "Açıklama çok kısa (%d kelime)."
+
+msgid "Stock is managed, but no quantity is set."
+msgstr "Stok yönetimi açık, ancak miktar belirtilmemiş."
+
+#, php-format
+msgid "The stock quantity is negative (%d). More was sold than you had."
+msgstr "Stok miktarı negatif (%d). Elinizdekinden fazlası satılmış."
+
+#, php-format
+msgid "Marked \"In stock\" but the quantity is %d and backorders are off. Usually caused by an import or another plugin."
+msgstr "\"Stokta\" olarak işaretli, ancak miktar %d ve ön sipariş kapalı. Bunun nedeni genellikle bir içe aktarma işlemi veya başka bir eklentidir."
+
+#, php-format
+msgid "Marked \"Out of stock\" although %d are in stock. You may be losing sales."
+msgstr "Stokta %d adet olmasına rağmen \"Stokta yok\" olarak işaretli. Satış kaybediyor olabilirsiniz."
+
+#, php-format
+msgid "This product could not be checked: %s"
+msgstr "Bu ürün kontrol edilemedi: %s"
+
+#, php-format
+msgid "The description seems to contain text an AI chatbot wrote to you, not to customers: \"%s\". Read it and delete what does not belong."
+msgstr "Açıklamada, bir yapay zekâ sohbet robotunun müşterilere değil size yazdığı bir metin var gibi görünüyor: \"%s\". Metni okuyun ve oraya ait olmayan kısımları silin."
+
+msgid "The buy button goes to a search page, not to this product. Customers have to find it themselves."
+msgstr "Satın alma düğmesi bu ürüne değil, bir arama sayfasına gidiyor. Müşterilerin ürünü kendilerinin bulması gerekiyor."
+
+msgid "No price. WooCommerce still shows the buy button, but customers do not see what it costs before they click."
+msgstr "Fiyat yok. WooCommerce satın alma düğmesini yine de gösteriyor, ancak müşteriler tıklamadan önce ürünün fiyatını göremiyor."
+
+msgid "No SKU. SKUs help with imports, stock lists and price-comparison sites."
+msgstr "Stok kodu yok. Stok kodları içe aktarma işlemlerinde, stok listelerinde ve fiyat karşılaştırma sitelerinde işe yarar."
+
+#, php-format
+msgid "Another %1$d published product(s) have exactly the same name. SKU: this one %2$s, the others %3$s. If they are different versions, put the difference (size, colour, storage) in the name."
+msgstr "Tam olarak aynı ada sahip, yayınlanmış %1$d ürün daha var. Stok kodu: bu ürün %2$s, diğerleri %3$s. Bunlar aynı ürünün farklı seçenekleriyse aralarındaki farkı (boyut, renk, depolama alanı) ada ekleyin."
+
+#, php-format
+msgid "Another %d published product(s) have exactly the same name. Customers may not tell them apart."
+msgstr "Tam olarak aynı ada sahip, yayınlanmış %d ürün daha var. Müşteriler bunları birbirinden ayırt edemeyebilir."
+
+msgid "No price"
+msgstr "Fiyat yok"
+
+msgid "Variable product with no priced variation"
+msgstr "Hiçbir varyasyonunun fiyatı olmayan varyasyonlu ürün"
+
+msgid "Sale price not lower than regular price"
+msgstr "İndirimli fiyat normal fiyattan düşük değil"
+
+msgid "Buy button with no link"
+msgstr "Bağlantısı olmayan satın alma düğmesi"
+
+msgid "Buy button with a broken link"
+msgstr "Bağlantısı bozuk satın alma düğmesi"
+
+msgid "Price is 0"
+msgstr "Fiyat 0"
+
+msgid "Some variations have no price"
+msgstr "Bazı varyasyonların fiyatı yok"
+
+msgid "Ended sale still active"
+msgstr "Süresi dolan indirim hâlâ etkin"
+
+msgid "Empty grouped product"
+msgstr "Boş gruplandırılmış ürün"
+
+msgid "No name"
+msgstr "Ad yok"
+
+msgid "No image"
+msgstr "Görsel yok"
+
+msgid "Image deleted"
+msgstr "Görsel silinmiş"
+
+msgid "No category"
+msgstr "Kategori yok"
+
+msgid "No description"
+msgstr "Açıklama yok"
+
+msgid "Leftover chatbot text"
+msgstr "Sohbet robotundan kalan metin"
+
+msgid "Stock quantity missing"
+msgstr "Stok miktarı belirtilmemiş"
+
+msgid "Negative stock"
+msgstr "Negatif stok"
+
+msgid "\"In stock\" with no stock"
+msgstr "Stokta olmadığı hâlde \"Stokta\""
+
+msgid "\"Out of stock\" with stock"
+msgstr "Stokta olduğu hâlde \"Stokta yok\""
+
+msgid "Could not be checked"
+msgstr "Kontrol edilemedi"
+
+msgid "Buy button goes to a search page"
+msgstr "Satın alma düğmesi bir arama sayfasına gidiyor"
+
+msgid "External product with no price"
+msgstr "Fiyatı olmayan harici ürün"
+
+msgid "Very short description"
+msgstr "Çok kısa açıklama"
+
+msgid "Image without alternative text"
+msgstr "Alternatif metni olmayan görsel"
+
+msgid "No SKU"
+msgstr "Stok kodu yok"
+
+msgid "Same name as another product"
+msgstr "Başka bir ürünle aynı ad"
+
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s ürün"
+msgstr[1] "%s ürün"
+
+#, php-format
+msgid "%s product has a problem"
+msgid_plural "%s products have a problem"
+msgstr[0] "%s üründe sorun var"
+msgstr[1] "%s üründe sorun var"
+
+#, php-format
+msgid "%s product has a warning"
+msgid_plural "%s products have a warning"
+msgstr[0] "%s üründe uyarı var"
+msgstr[1] "%s üründe uyarı var"
+
+#, php-format
+msgid "No problems or warnings. %s product has a tip you can look at when you have time."
+msgid_plural "No problems or warnings. %s products have tips you can look at when you have time."
+msgstr[0] "Sorun veya uyarı yok. %s üründe, vaktiniz olduğunda bakabileceğiniz ipuçları var."
+msgstr[1] "Sorun veya uyarı yok. %s üründe, vaktiniz olduğunda bakabileceğiniz ipuçları var."
+
+#, php-format
+msgid "%s more thing"
+msgid_plural "%s more things"
+msgstr[0] "%s bulgu daha"
+msgstr[1] "%s bulgu daha"
