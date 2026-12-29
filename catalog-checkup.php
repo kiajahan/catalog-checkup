@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Catalog Checkup for WooCommerce
  * Description:       Finds products that lose sales: no price, a buy button with no link, a sale price that is not lower, no image, no category, wrong stock status and more. Reads only your own WooCommerce data; it never visits any website.
- * Version:           1.7.2
+ * Version:           1.7.3
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CATALOGCHECKUP_VERSION', '1.7.2' );
+define( 'CATALOGCHECKUP_VERSION', '1.7.3' );
 define( 'CATALOGCHECKUP_FILE', __FILE__ );
 define( 'CATALOGCHECKUP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CATALOGCHECKUP_URL', plugin_dir_url( __FILE__ ) );
