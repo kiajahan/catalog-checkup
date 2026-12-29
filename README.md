@@ -20,7 +20,7 @@ Requires WordPress 6.5+, WooCommerce 8.0+ and PHP 7.4+.
 2. In WordPress, go to **Plugins → Add New → Upload Plugin**, select the ZIP, install it and activate the plugin.
 3. Open **WooCommerce → Catalog Checkup** and click **Check all products**.
 
-Available in English and Persian (فارسی), with right-to-left support.
+Available in English, Persian (فارسی) and Turkish (Türkçe), with right-to-left support.
 
 ## Read the report
 
@@ -142,7 +142,9 @@ python tools/build-zip.py
 
 Bug reports, translations, tests and code are welcome, in English or Persian. Start with [CONTRIBUTING.md](CONTRIBUTING.md). Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). Please report security problems privately, as described in [SECURITY.md](SECURITY.md).
 
-Translations into [Arabic](https://github.com/kiajahan/catalog-checkup/issues/9) and [Turkish](https://github.com/kiajahan/catalog-checkup/issues/10) are open for anyone who would like to help. Contributors are thanked by name here and in the release notes.
+A translation into [Arabic](https://github.com/kiajahan/catalog-checkup/issues/9) is open for anyone who would like to help. Contributors are thanked by name here and in the release notes.
+
+Thanks to [berkhanozturk](https://github.com/berkhanozturk) for the Turkish translation.
 
 What changed in each version: [CHANGELOG.md](CHANGELOG.md).
 

@@ -4,7 +4,7 @@ Tags: woocommerce, products, catalog, audit, inventory
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.7.2
+Stable tag: 1.7.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,7 +49,7 @@ Tips:
 
 The report shows how many products have each issue; click one to see just those products. Each row links to the product's edit screen. You can also download the report as an Excel file.
 
-**Persian (fa_IR) translation included**, with right-to-left screens.
+**Persian (fa_IR) and Turkish (tr_TR) translations included**, with right-to-left screens for Persian.
 
 Developers can add their own checks with the `catalogcheckup_product_facts`, `catalogcheckup_product_issues` and `catalogcheckup_issue_message` filters.
 
@@ -98,6 +98,9 @@ The stored results (one hidden field per product), the time of the last check an
 2. A shop where nothing urgent is left.
 
 == Changelog ==
+
+= 1.7.3 =
+* New: Turkish translation in the GitHub edition, by berkhanozturk. Thank you!
 
 = 1.7.2 =
 * Fixed: in shops that use Polylang, the full check and the report left out the products of other languages. Products of every language are checked now, and a translation with the same name is not reported as a duplicate.

@@ -30,7 +30,7 @@ def content(rel):
         text = cut(data.decode('utf-8'), r'\r?\n// GitHub edition: start\..*?// GitHub edition: end\.\r?\n')
         data = cut(text, r' \* Domain Path:[^\n]*\n').encode('utf-8')
     if WPORG and rel == 'readme.txt':
-        data = cut(data.decode('utf-8'), r'\*\*Persian \(fa_IR\) translation included\*\*[^\n]*\n\r?\n').encode('utf-8')
+        data = cut(data.decode('utf-8'), r'\*\*Persian \(fa_IR\) and Turkish \(tr_TR\) translations included\*\*[^\n]*\n\r?\n').encode('utf-8')
     return data
 
 

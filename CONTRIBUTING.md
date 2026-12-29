@@ -60,7 +60,7 @@ For every change to an admin screen, check these by hand:
 
 ## Translations
 
-Persian (fa_IR) is included. To add another language:
+Persian (fa_IR) and Turkish (tr_TR) are included. To add another language:
 
 1. Copy `languages/catalog-checkup.pot` to `languages/catalog-checkup-<locale>.po`, for example `catalog-checkup-de_DE.po`.
 2. Translate it with Poedit or a similar tool. Set `Language` and `Plural-Forms` in the header.

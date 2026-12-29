@@ -2,6 +2,10 @@
 
 Files and dates are on the [releases page](https://github.com/kiajahan/catalog-checkup/releases). Made from `readme.txt` by `tools/build_changelog.py`.
 
+## 1.7.3
+
+- New: Turkish translation in the GitHub edition, by berkhanozturk. Thank you!
+
 ## 1.7.2
 
 - Fixed: in shops that use Polylang, the full check and the report left out the products of other languages. Products of every language are checked now, and a translation with the same name is not reported as a duplicate.
